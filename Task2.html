@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="Task2.css">
+</head>
+<body>
+
+  <div class="question-container">
+    <div class="question-mark">?</div>
+    <div class="problem-popup">
+      <p>
+        <h3>Task 2</h3>
+        To build a stopwatch web application, you can use HTML, CSS, and JavaScript. 
+        HTML is used to structure the elements of the application. 
+        By implementing functions for starting, pausing, and resetting the stopwatch, 
+        as well as tracking and displaying lap times, users can accurately measure and 
+        record time intervals. With these technologies and functionalities, you can create 
+        an interactive and user-friendly stopwatch web application.
+      </p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <h2>How to Use</h2>
+    <p><strong>Start:</strong> Begin the stopwatch.</p>
+    <p><strong>Pause:</strong> Stop timing temporarily.</p>
+    <p><strong>Reset:</strong> Clear the stopwatch and laps.</p>
+    <p><strong>Lap:</strong> Record the current time.</p>
+  </div>
+
+  <div class="stopwatch-container">
+    <h1>Stopwatch</h1>
+    <div id="display">00:00:00.000</div>
+
+    <div class="buttons">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+      <button id="lapBtn">Lap</button>
+    </div>
+
+    <h2>Laps</h2>
+    <ul id="laps"></ul>
+  </div>
+
+  <script src="Task2.js"></script>
+</body>
+</html>
